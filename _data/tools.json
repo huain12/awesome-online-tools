@@ -5040,5 +5040,13 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  {
+    "name": "Free Online Calculator",
+    "url": "https://huain12.github.io/calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free scientific and all-in-one calculators for math, finance, health and everyday conversions, with no sign-up.",
+    "featured": false
   }
 ]
